@@ -33,10 +33,18 @@
     "commander": "^5.1.0",
     "csv": "^6.2.2",
     "entities": "^4.4.0",
-    "mocha": "^10.1.0",
     "xml2js": "^0.6.2"
   },
   "devDependencies": {
+    "mocha": "^12.0.3",
     "nock": "^13.2.9"
+  },
+  "peerDependencies": {
+    "mocha": ">=10.1.0"
+  },
+  "peerDependenciesMeta": {
+    "mocha": {
+      "optional": true
+    }
   }
 }
